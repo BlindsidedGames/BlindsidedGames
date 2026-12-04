@@ -22,6 +22,12 @@
       "preview_bucket_name": "blindsidedgames-quiz-shares-preview"
     }
   ],
+  "analytics_engine_datasets": [
+    {
+      "binding": "IDS_ANALYTICS",
+      "dataset": "ids_gameplay_events"
+    }
+  ],
   "vars": {
     "CONTACT_RATE_LIMIT_WINDOW_SECONDS": "600",
     "CONTACT_RATE_LIMIT_MAX_REQUESTS": "5",
