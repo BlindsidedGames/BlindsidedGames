@@ -27,11 +27,20 @@ export type SingleFlowNavItem = {
 
 export type SocialLink = {
   label: string;
+  accessibleLabel?: string;
   href: string;
   iconClass: string;
 };
 
 export const SINGLE_FLOW_NAV_ITEMS: SingleFlowNavItem[] = [
+  {
+    id: 'games',
+    label: 'Games',
+    kind: 'section',
+    href: '#games',
+    sectionId: 'games',
+    iconClass: 'fa-solid fa-gamepad'
+  },
   {
     id: 'profile',
     label: 'Profile',
@@ -57,22 +66,6 @@ export const SINGLE_FLOW_NAV_ITEMS: SingleFlowNavItem[] = [
     iconClass: 'fa-solid fa-compass-drafting'
   },
   {
-    id: 'ai',
-    label: 'AI',
-    kind: 'section',
-    href: '#ai',
-    sectionId: 'ai',
-    iconClass: 'fa-solid fa-wand-magic-sparkles'
-  },
-  {
-    id: 'games',
-    label: 'Games',
-    kind: 'section',
-    href: '#games',
-    sectionId: 'games',
-    iconClass: 'fa-solid fa-gamepad'
-  },
-  {
     id: 'support',
     label: 'Support',
     kind: 'section',
@@ -91,18 +84,21 @@ export const SINGLE_FLOW_NAV_ITEMS: SingleFlowNavItem[] = [
 
 export const SOCIAL_LINKS: SocialLink[] = [
   {
-    label: 'Discord',
+    label: 'Blindsided',
+    accessibleLabel: 'Blindsided on Discord',
     href: 'https://discord.gg/dKaEy6MFCP',
     iconClass: 'fa-brands fa-discord'
   },
   {
-    label: 'YouTube',
+    label: 'Blindsided Games',
+    accessibleLabel: 'Blindsided Games on YouTube',
     href: 'https://www.youtube.com/@blindsidedgames',
     iconClass: 'fa-brands fa-youtube'
   },
   {
-    label: 'X',
-    href: 'https://twitter.com/BlindsidedGames',
+    label: 'Vathreon',
+    accessibleLabel: 'Vathreon on X',
+    href: 'https://x.com/VathreonBS',
     iconClass: 'fa-brands fa-x-twitter'
   },
   {
@@ -131,12 +127,13 @@ export const FEATURED_RELEASE = {
 export const GAME_PORTFOLIO: GameEntry[] = [
   {
     title: 'The Daily Quiz',
-    subtitle: 'Coming soon on mobile',
+    subtitle: 'Available on iOS',
     description:
       'A polished daily trivia app with official packs, quick-start runs, self-eval or multi-choice play, and a rotating daily challenge feed.',
     image: '/img/the-daily-quiz-icon.png',
     imageAlt: 'The Daily Quiz app icon',
-    links: [{ label: 'Coming Soon', disabled: true }]
+    primaryHref: 'https://apps.apple.com/au/app/the-daily-quiz/id6760318282',
+    links: [{ label: 'iOS', href: 'https://apps.apple.com/au/app/the-daily-quiz/id6760318282', external: true }]
   },
   {
     title: 'Eternum Inc',

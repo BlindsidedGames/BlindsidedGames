@@ -1,8 +1,7 @@
 ---
 import FlowLayout from '../layouts/FlowLayout.astro';
-import { GAME_PORTFOLIO, SOCIAL_LINKS } from '../data/site';
+import { SOCIAL_LINKS } from '../data/site';
 
-const featuredGames = GAME_PORTFOLIO;
 ---
 
 <FlowLayout
@@ -12,7 +11,7 @@ const featuredGames = GAME_PORTFOLIO;
   ogImage="/img/logo.jpg"
 >
   <div class="flow-sections">
-    <section id="profile" class="flow-section" data-flow-section data-section-id="profile" data-reveal>
+<section aria-label="Games" id="games" class="flow-section" data-flow-section data-section-id="games" data-reveal> <div class="section-shell single-column">  <div class="games-grid catalog-grid featured-grid"><article class="panel game-showcase mobile-gallery-card"> <a class="game-showcase-media" href="/games/idledysonswarm.html" aria-label="Open Idle Dyson Swarm"> <picture><source media="(min-width:0px)" srcset="/game-review-assets/ids-steam-header.jpg"><img src="/game-review-assets/ids-steam-capsule.jpg" alt="Idle Dyson Swarm cover image" loading="lazy" decoding="async"></picture> </a> <div class="game-showcase-copy"> <h3>Idle Dyson Swarm</h3> <p>A long-running idle strategy release available across mobile and desktop storefronts.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="https://apps.apple.com/au/app/idle-dyson-swarm/id1631060225" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> iOS </a><a href="https://play.google.com/store/apps/details?id=com.blindsidedgames.idledysonswarm&hl=en&gl=US" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Google Play </a><a href="https://apps.apple.com/au/app/idle-dyson-swarm/id1631060225" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Mac </a><a href="https://store.steampowered.com/app/4348570/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Steam </a> </div> <p class="eyebrow subtle game-tag">Incremental strategy</p> </div> <a class="mobile-game-link" href="/games/idledysonswarm.html" aria-label="Explore the Universe in Idle Dyson Swarm">Explore the Universe <span aria-hidden="true">→</span></a></div> </article><article class="panel game-showcase mobile-gallery-card"><a class="game-showcase-media" href="/games/echoes-of-vatheria.html" aria-label="Open Echoes of Vatheria"><picture><source media="(min-width:0px)" srcset="/game-review-assets/echoes-steam-header.jpg"><img src="/game-review-assets/echoes-steam-capsule.jpg" alt="Echoes of Vatheria cover artwork" loading="lazy" decoding="async"></picture></a><div class="game-showcase-copy"><h3>Echoes of Vatheria</h3><p>A pixel-art idle RPG about gear, growing ingredients and building a stronger adventurer.</p><div class="game-showcase-meta"><div class="button-row compact"><a class="btn btn-secondary" href="https://store.steampowered.com/app/2940000/">Steam</a><a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.blindsidedgames.echoesofvasteria">Google Play</a><a class="btn btn-secondary" href="https://apps.apple.com/app/id6749265146">iOS</a></div><p class="eyebrow subtle game-tag">Idle RPG</p></div><a class="mobile-game-link" href="/games/echoes-of-vatheria.html" aria-label="Explore Vatheria in Echoes of Vatheria">Explore Vatheria <span aria-hidden="true">→</span></a></div></article> <article class="panel game-showcase mobile-gallery-card"><a class="game-showcase-media" href="https://store.steampowered.com/app/4155330/" aria-label="View Pulse Citadel on Steam"><img src="/game-review-assets/pulse-steam-header.jpg" alt="Pulse Citadel" width="460" height="215"></a><div class="game-showcase-copy"><a class="mobile-game-link" href="https://store.steampowered.com/app/4155330/" aria-label="Wishlist Pulse Citadel on Steam">Wishlist on Steam <span aria-hidden="true">↗</span></a></div></article><article class="panel game-showcase mobile-gallery-card"><a class="game-showcase-media" href="https://mapatk.com/" aria-label="Play Map Attack in your browser"><img src="/game-review-assets/mapattack-steam-header.jpg" alt="Map Attack" width="920" height="430"></a><div class="game-showcase-copy"><a class="mobile-game-link" href="https://mapatk.com/" aria-label="Play Map Attack in your browser">Play in browser <span aria-hidden="true">↗</span></a></div></article></div><h2 id="more-games" class="more-games-heading">More games</h2><div class="games-grid catalog-grid legacy-grid"><article class="panel game-showcase daily-quiz-card"> <a class="game-showcase-media" href="https://apps.apple.com/au/app/the-daily-quiz/id6760318282" target="_blank" rel="noopener noreferrer" aria-label="Open The Daily Quiz on the App Store"> <img src="/img/the-daily-quiz-icon.png" alt="The Daily Quiz app icon" loading="lazy" decoding="async"> </a> <div class="game-showcase-copy"> <h3>The Daily Quiz</h3> <p>Test your knowledge with a fresh quiz each day.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="https://apps.apple.com/au/app/the-daily-quiz/id6760318282" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">iOS</a> </div> <p class="eyebrow subtle game-tag">Available on iOS</p> </div> </div> </article><article class="panel game-showcase"> <a class="game-showcase-media" href="https://apps.apple.com/au/app/eternum-inc/id6741140312" target="_blank" rel="noopener noreferrer" aria-label="Open Eternum Inc"> <img src="/img/EternumInc.webp" alt="Eternum Inc cover image" loading="lazy" decoding="async"> </a> <div class="game-showcase-copy"> <h3>Eternum Inc</h3> <p>Build production, rewind time and unlock new upgrades.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="https://apps.apple.com/au/app/eternum-inc/id6741140312" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> iOS </a><a href="https://play.google.com/store/apps/details?id=com.blindsidedgames.idleeternum&hl=en_AU" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Google Play </a> </div> <p class="eyebrow subtle game-tag">Idle incremental</p> </div> </div> </article><article class="panel game-showcase"> <a class="game-showcase-media" href="https://apps.apple.com/au/app/nebula-navigator/id6477858262" target="_blank" rel="noopener noreferrer" aria-label="Open Nebula Navigator"> <img src="/img/Nebula%20Navigator.webp" alt="Nebula Navigator cover image" loading="lazy" decoding="async"> </a> <div class="game-showcase-copy"> <h3>Nebula Navigator</h3> <p>Fight the corporation before it wipes out entire galaxies.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="https://apps.apple.com/au/app/nebula-navigator/id6477858262" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> iOS </a><a href="https://play.google.com/store/apps/details?id=com.blindsidedgames.nebulanavigator&hl=en_AU" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Google Play </a> </div> <p class="eyebrow subtle game-tag">Incremental space warfare</p> </div> </div> </article><article class="panel game-showcase"> <a class="game-showcase-media" href="https://apps.apple.com/si/app/idle-dyson-swarm-nanite/id6526468962" target="_blank" rel="noopener noreferrer" aria-label="Open Idle Dyson Swarm: Nanite"> <img src="/img/IdsNanite.webp" alt="Idle Dyson Swarm: Nanite cover image" loading="lazy" decoding="async"> </a> <div class="game-showcase-copy"> <h3>Idle Dyson Swarm: Nanite</h3> <p>Build replicators to grow your nanite swarm.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="https://apps.apple.com/si/app/idle-dyson-swarm-nanite/id6526468962" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> iOS </a><a href="https://play.google.com/store/apps/details?id=com.blindsidedgames.idledysonswarmnanite&hl=en_AU" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Google Play </a> </div> <p class="eyebrow subtle game-tag">Idle strategy</p> </div> </div> </article><article class="panel game-showcase"> <a class="game-showcase-media" href="/games/skrimpfall.html" aria-label="Open Skrimp Fall"> <img src="/img/SkrimpFall.gif" alt="Skrimp Fall cover image" loading="lazy" decoding="async"> </a> <div class="game-showcase-copy"> <h3>Skrimp Fall</h3> <p>Move portals and watch Skrimp tumble through them.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="https://apps.apple.com/us/app/skrimp-fall/id6447680173" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> iOS </a><a href="https://play.google.com/store/apps/details?id=com.blindsidedgames.skrimpdrop" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Google Play </a> </div> <p class="eyebrow subtle game-tag">Incremental simulation physics</p> </div> </div> </article><article class="panel game-showcase"> <a class="game-showcase-media" href="/games/idlesheepcounting.html" aria-label="Open Idle Sheep Counting"> <img src="/img/Idle%20Sheep%20Counting.webp" alt="Idle Sheep Counting cover image" loading="lazy" decoding="async"> </a> <div class="game-showcase-copy"> <h3>Idle Sheep Counting</h3> <p>Shear sheep, collect Golden Fleece and dig for bones.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="https://apps.apple.com/au/app/idle-sheep-counter/id1639432790" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> iOS </a><a href="https://play.google.com/store/apps/details?id=com.blindsidedgames.countingsheep&hl=en_AU&gl=US" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Google Play </a> </div> <p class="eyebrow subtle game-tag">Incremental strategy</p> </div> </div> </article><article class="panel game-showcase"> <a class="game-showcase-media" href="/games/idle-spaceflight.html" aria-label="Open Idle Spaceflight"> <img src="/img/IdleSpaceflight.png" alt="Idle Spaceflight cover image" loading="lazy" decoding="async"> </a> <div class="game-showcase-copy"> <h3>Idle Spaceflight</h3> <p>Collect matter and build modules that produce more.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="https://apps.apple.com/au/app/idle-spaceflight/id1538856127" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> iOS </a> </div> <p class="eyebrow subtle game-tag">Incremental strategy</p> </div> </div> </article><article class="panel game-showcase"> <a class="game-showcase-media" href="/games/rocketmania.html" aria-label="Open Rocket Mania"> <img src="/img/RocketMania.png" alt="Rocket Mania cover image" loading="lazy" decoding="async"> </a> <div class="game-showcase-copy"> <h3>Rocket Mania</h3> <p>Fly from launch to landing pad without crashing.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="https://apps.apple.com/au/app/rocketmania/id1622522530" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> iOS </a><a href="https://play.google.com/store/apps/details?id=com.BlindsidedGames.RocketMania&hl=en&gl=US" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Google Play </a><a href="https://store.steampowered.com/app/1949810/Rocket_Mania/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"> Steam </a> </div> <p class="eyebrow subtle game-tag">Racing, exploration, 2D platformer</p> </div> </div> </article><article class="panel game-showcase"> <a class="game-showcase-media" href="/games/edge-spawn-td.html" aria-label="Open Edge-Spawn TD"> <img src="/img/EdgeSpawnTD.png" alt="Edge-Spawn TD prototype cover image" loading="lazy" decoding="async"> </a> <div class="game-showcase-copy"> <h3>Edge-Spawn TD</h3> <p>Place towers and walls to survive waves of enemies.</p> <div class="game-showcase-meta"> <div class="button-row compact"> <a href="/games/edge-spawn-td.html" class="btn btn-secondary"> Play Prototype </a> </div> <p class="eyebrow subtle game-tag">Browser prototype tower defense</p> </div> </div> </article> </div> </div> </section><section id="profile" class="flow-section" data-flow-section data-section-id="profile" data-reveal>
       <div class="section-shell single-column profile-shell">
         <aside class="panel profile-aside" data-reveal style="--reveal-delay: 80ms">
           <div class="profile-aside-head">
@@ -27,7 +26,7 @@ const featuredGames = GAME_PORTFOLIO;
           </div>
           <div class="social-inline" aria-label="Social channels">
             {SOCIAL_LINKS.map((social) => (
-              <a href={social.href} target="_blank" rel="noopener noreferrer" aria-label={social.label}>
+              <a href={social.href} target="_blank" rel="noopener noreferrer" aria-label={social.accessibleLabel ?? social.label}>
                 <i class:list={[social.iconClass]} aria-hidden="true"></i>
               </a>
             ))}
@@ -115,101 +114,7 @@ const featuredGames = GAME_PORTFOLIO;
       </div>
     </section>
 
-    <section id="ai" class="flow-section" data-flow-section data-section-id="ai" data-reveal>
-      <div class="section-shell split-column ai-shell">
-        <article class="panel narrative-panel ai-narrative-panel">
-          <h2>AI helps me ship faster and experiment further.</h2>
-          <p>
-            I use AI as a quality-first force multiplier. It accelerates research, prototyping, and implementation
-            loops so I can iterate faster without lowering standards on systems design, polish, or player experience.
-          </p>
-          <p>
-            For coding, the tooling is now too strong to ignore, especially as a legally blind developer where
-            high-leverage assistance materially improves execution speed and practical output quality.
-          </p>
-          <p>
-            My boundary is direct: I use AI to make better games, not just more games. Final quality ownership stays
-            with me, and visual craft still follows human artist standards, including the pixel art quality bar set by
-            creators like Kenmi.
-          </p>
-        </article>
-        <article class="panel narrative-panel ai-principles-panel">
-          <h3>AI principles in practice</h3>
-          <div class="ai-principles-group">
-            <h4>AI helps with</h4>
-            <ul>
-              <li>Faster research and idea validation</li>
-              <li>Coding acceleration and debugging support</li>
-              <li>Iteration loops that turn concepts into playable versions quickly</li>
-            </ul>
-          </div>
-          <div class="ai-principles-group">
-            <h4>AI never replaces</h4>
-            <ul>
-              <li>Final quality decisions and design ownership</li>
-              <li>Fair, player-first monetization standards</li>
-              <li>Human-led artistic direction and craft quality</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
 
-    <section id="games" class="flow-section" data-flow-section data-section-id="games" data-reveal>
-      <div class="section-shell single-column">
-        <div class="section-heading">
-          <h2>Shipped Titles and Active Experiments</h2>
-          <p>A live catalog of projects across browser, desktop, and mobile storefronts.</p>
-        </div>
-
-        <div class="games-grid">
-          {featuredGames.map((game) => (
-            <article class="panel game-showcase">
-              {game.primaryHref ? (
-                <a
-                  class="game-showcase-media"
-                  href={game.primaryHref}
-                  target={game.primaryHref.startsWith('http') ? '_blank' : undefined}
-                  rel={game.primaryHref.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  aria-label={`Open ${game.title}`}
-                >
-                  <img src={game.image} alt={game.imageAlt} loading="lazy" decoding="async" />
-                </a>
-              ) : (
-                <div class="game-showcase-media" aria-label={game.title}>
-                  <img src={game.image} alt={game.imageAlt} loading="lazy" decoding="async" />
-                </div>
-              )}
-              <div class="game-showcase-copy">
-                <h3>{game.title}</h3>
-                <p>{game.description}</p>
-                <div class="game-showcase-meta">
-                  <div class="button-row compact">
-                    {game.links.map((link) =>
-                      link.href && !link.disabled ? (
-                        <a
-                          href={link.href}
-                          target={link.external ? '_blank' : undefined}
-                          rel={link.external ? 'noopener noreferrer' : undefined}
-                          class="btn btn-secondary"
-                        >
-                          {link.label}
-                        </a>
-                      ) : (
-                        <span class="btn btn-secondary" aria-disabled="true">
-                          {link.label}
-                        </span>
-                      )
-                    )}
-                  </div>
-                  <p class="eyebrow subtle game-tag">{game.subtitle}</p>
-                </div>
-              </div>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
 
     <section id="support" class="flow-section" data-flow-section data-section-id="support" data-reveal>
       <div class="section-shell single-column">
@@ -244,3 +149,137 @@ const featuredGames = GAME_PORTFOLIO;
     </section>
   </div>
 </FlowLayout>
+
+
+
+<style is:global>
+.game-showcase-media:has(img[src$="-steam-capsule.jpg"]){aspect-ratio:2/3;height:auto;min-height:0;align-self:start}.game-showcase-media img[src$="-steam-capsule.jpg"]{position:static;display:block;width:100%;height:auto;object-fit:contain!important}
+/* Local narrow-card review: preserve the existing outer grid. */
+.games-grid .game-showcase{min-width:0}
+.game-showcase-copy{min-width:0;overflow-wrap:anywhere}
+.game-showcase-meta{flex-wrap:wrap;min-width:0}
+.game-showcase-meta .button-row{min-width:0;max-width:100%;flex-wrap:wrap}
+.game-showcase-meta .btn{white-space:normal;max-width:100%;text-align:center}
+.game-showcase-meta .game-tag{white-space:normal;overflow-wrap:anywhere;min-width:0;max-width:100%}
+
+@media(max-width:600px){
+ .game-showcase.mobile-gallery-card{display:flex;flex-direction:column;padding:0;gap:0;overflow:hidden}
+ .game-showcase.mobile-gallery-card .game-showcase-media{width:100%;height:auto;min-height:0;aspect-ratio:460/215;border:0;border-radius:0;display:block}
+ .game-showcase-media picture{display:block;width:100%}
+ .game-showcase-media picture img{width:100%;height:auto;display:block;position:static}
+ .game-showcase.mobile-gallery-card .game-showcase-copy{display:block;padding:16px;min-height:0}
+ .game-showcase.mobile-gallery-card .game-showcase-copy>h3,
+ .game-showcase.mobile-gallery-card .game-showcase-meta{display:none}
+ .mobile-game-link{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;color:#f3efff;font-weight:700;text-decoration:none}
+ .mobile-game-link:focus-visible,.game-showcase-media:focus-visible{outline:3px solid #c9b0ff;outline-offset:-3px}
+}
+@media(min-width:601px){.mobile-game-link{display:none}}
+@media(max-width:600px){.game-showcase.mobile-gallery-card .game-showcase-copy>p{display:none}.game-showcase.mobile-gallery-card .game-showcase-copy{padding:0 16px}.mobile-game-link{margin:0;min-height:48px}} @media(max-width:600px){
+.games-grid .game-showcase:not(.mobile-gallery-card){grid-template-columns:88px minmax(0,1fr);grid-template-rows:min-content 1fr auto;gap:10px 14px;align-items:start}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-copy{display:contents}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-copy>h3{grid-column:2;grid-row:1;align-self:start;margin:0}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-copy>p{grid-column:2;grid-row:2;margin:0}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-meta{grid-column:1/-1;grid-row:3;margin-top:4px}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-media{grid-column:1;grid-row:1/span 2;align-self:start;height:132px;min-height:0}
+.game-showcase:not(.mobile-gallery-card) .game-tag{display:none}
+.game-showcase:not(.mobile-gallery-card) .button-row{width:100%;gap:8px}
+.game-showcase:not(.mobile-gallery-card) .button-row.compact .btn{min-height:44px;flex:1 1 auto;justify-content:center}
+}
+
+.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.catalog-grid .game-showcase{grid-column:auto}
+@media(max-width:1400px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.catalog-grid{grid-template-columns:minmax(0,1fr)}}
+.catalog-grid .mobile-gallery-card{align-self:start;grid-column:auto;display:flex;flex-direction:column;padding:0;gap:0;overflow:hidden;min-width:0}
+.catalog-grid .mobile-gallery-card .game-showcase-media{display:block;width:100%;height:auto;min-height:0;aspect-ratio:460/215!important;border:0;border-radius:0;align-self:start}
+.catalog-grid .mobile-gallery-card .game-showcase-media picture{display:block;width:100%}
+.catalog-grid .mobile-gallery-card .game-showcase-media img{position:static;display:block;width:100%;height:auto;aspect-ratio:460/215;object-fit:contain!important}
+.catalog-grid .mobile-gallery-card .game-showcase-copy{display:block;padding:0 16px;min-height:0}
+.catalog-grid .mobile-gallery-card .game-showcase-copy>h3,.catalog-grid .mobile-gallery-card .game-showcase-copy>p,.catalog-grid .mobile-gallery-card .game-showcase-meta{display:none}
+.catalog-grid .mobile-game-link{display:flex;align-items:center;justify-content:space-between;min-height:48px;margin:0;color:#f3efff;font-weight:700;text-decoration:none}
+
+
+.game-tag{display:none!important}
+
+.catalog-grid .game-showcase:not(.mobile-gallery-card) .game-showcase-media{align-self:start;height:177px;min-height:0}
+@media(max-width:600px){.catalog-grid .game-showcase:not(.mobile-gallery-card) .game-showcase-media{height:132px}}
+
+#games{padding-top:1rem}#games .section-shell{gap:0}
+
+
+
+.more-games-heading{font:600 21px/1.4 Sora,sans-serif;margin:40px 0 18px;color:#eeeaf5}
+.legacy-grid{align-items:start!important}.legacy-grid .game-showcase{align-self:start}
+.featured-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+@media(max-width:1000px){.featured-grid{grid-template-columns:1fr!important;max-width:600px;width:100%;margin-inline:auto}}
+
+</style>
+
+<style is:global>
+.game-showcase-media:has(img[src$="-steam-capsule.jpg"]){aspect-ratio:2/3;height:auto;min-height:0;align-self:start}.game-showcase-media img[src$="-steam-capsule.jpg"]{position:static;display:block;width:100%;height:auto;object-fit:contain!important}
+/* Local narrow-card review: preserve the existing outer grid. */
+.games-grid .game-showcase{min-width:0}
+.game-showcase-copy{min-width:0;overflow-wrap:anywhere}
+.game-showcase-meta{flex-wrap:wrap;min-width:0}
+.game-showcase-meta .button-row{min-width:0;max-width:100%;flex-wrap:wrap}
+.game-showcase-meta .btn{white-space:normal;max-width:100%;text-align:center}
+.game-showcase-meta .game-tag{white-space:normal;overflow-wrap:anywhere;min-width:0;max-width:100%}
+
+@media(max-width:600px){
+ .game-showcase.mobile-gallery-card{display:flex;flex-direction:column;padding:0;gap:0;overflow:hidden}
+ .game-showcase.mobile-gallery-card .game-showcase-media{width:100%;height:auto;min-height:0;aspect-ratio:460/215;border:0;border-radius:0;display:block}
+ .game-showcase-media picture{display:block;width:100%}
+ .game-showcase-media picture img{width:100%;height:auto;display:block;position:static}
+ .game-showcase.mobile-gallery-card .game-showcase-copy{display:block;padding:16px;min-height:0}
+ .game-showcase.mobile-gallery-card .game-showcase-copy>h3,
+ .game-showcase.mobile-gallery-card .game-showcase-meta{display:none}
+ .mobile-game-link{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;color:#f3efff;font-weight:700;text-decoration:none}
+ .mobile-game-link:focus-visible,.game-showcase-media:focus-visible{outline:3px solid #c9b0ff;outline-offset:-3px}
+}
+@media(min-width:601px){.mobile-game-link{display:none}}
+@media(max-width:600px){.game-showcase.mobile-gallery-card .game-showcase-copy>p{display:none}.game-showcase.mobile-gallery-card .game-showcase-copy{padding:0 16px}.mobile-game-link{margin:0;min-height:48px}} @media(max-width:600px){
+.games-grid .game-showcase:not(.mobile-gallery-card){grid-template-columns:88px minmax(0,1fr);grid-template-rows:min-content 1fr auto;gap:10px 14px;align-items:start}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-copy{display:contents}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-copy>h3{grid-column:2;grid-row:1;align-self:start;margin:0}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-copy>p{grid-column:2;grid-row:2;margin:0}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-meta{grid-column:1/-1;grid-row:3;margin-top:4px}
+.game-showcase:not(.mobile-gallery-card) .game-showcase-media{grid-column:1;grid-row:1/span 2;align-self:start;height:132px;min-height:0}
+.game-showcase:not(.mobile-gallery-card) .game-tag{display:none}
+.game-showcase:not(.mobile-gallery-card) .button-row{width:100%;gap:8px}
+.game-showcase:not(.mobile-gallery-card) .button-row.compact .btn{min-height:44px;flex:1 1 auto;justify-content:center}
+}
+
+.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.catalog-grid .game-showcase{grid-column:auto}
+@media(max-width:1400px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.catalog-grid{grid-template-columns:minmax(0,1fr)}}
+.catalog-grid .mobile-gallery-card{align-self:start;grid-column:auto;display:flex;flex-direction:column;padding:0;gap:0;overflow:hidden;min-width:0}
+.catalog-grid .mobile-gallery-card .game-showcase-media{display:block;width:100%;height:auto;min-height:0;aspect-ratio:460/215!important;border:0;border-radius:0;align-self:start}
+.catalog-grid .mobile-gallery-card .game-showcase-media picture{display:block;width:100%}
+.catalog-grid .mobile-gallery-card .game-showcase-media img{position:static;display:block;width:100%;height:auto;aspect-ratio:460/215;object-fit:contain!important}
+.catalog-grid .mobile-gallery-card .game-showcase-copy{display:block;padding:0 16px;min-height:0}
+.catalog-grid .mobile-gallery-card .game-showcase-copy>h3,.catalog-grid .mobile-gallery-card .game-showcase-copy>p,.catalog-grid .mobile-gallery-card .game-showcase-meta{display:none}
+.catalog-grid .mobile-game-link{display:flex;align-items:center;justify-content:space-between;min-height:48px;margin:0;color:#f3efff;font-weight:700;text-decoration:none}
+
+
+.game-tag{display:none!important}
+
+.catalog-grid .game-showcase:not(.mobile-gallery-card) .game-showcase-media{align-self:start;height:177px;min-height:0}
+@media(max-width:600px){.catalog-grid .game-showcase:not(.mobile-gallery-card) .game-showcase-media{height:132px}}
+
+#games{padding-top:1rem}#games .section-shell{gap:0}
+
+
+
+.more-games-heading{font:600 21px/1.4 Sora,sans-serif;margin:40px 0 18px;color:#eeeaf5}
+.legacy-grid{align-items:stretch!important;gap:20px}
+.legacy-grid .game-showcase{align-self:stretch;padding:22px;min-width:0}
+.legacy-grid .game-showcase-copy{min-height:177px;align-self:stretch;grid-template-rows:auto 1fr auto}
+.legacy-grid .game-showcase-meta{align-self:end;margin-top:12px}
+.legacy-grid .game-showcase-media img{object-fit:cover}
+@media(max-width:600px){.legacy-grid{gap:16px}.legacy-grid .game-showcase{padding:18px}.legacy-grid .game-showcase-meta{margin-top:8px}.legacy-grid .game-showcase-copy{min-height:0}.legacy-grid .button-row.compact .btn{flex:0 1 auto}}
+.featured-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+@media(max-width:1200px){.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:600px){.featured-grid{grid-template-columns:1fr!important;width:100%}}
+
+.legacy-grid .game-showcase-copy>h3,.legacy-grid .game-showcase-copy>p{margin:0}@media(min-width:601px){.catalog-grid.legacy-grid .game-showcase .game-showcase-media{height:100%;min-height:177px;align-self:stretch}}
+</style>
