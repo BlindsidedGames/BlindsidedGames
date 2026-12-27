@@ -4,24 +4,71 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
   title="Policy"
-  description="Read the Blindsided Games privacy and data handling policy for website and game services, including analytics, advertising, and contact submissions."
+  description="Read the privacy policy for Bin Day – Garbage Trucks and learn how Blindsided Games handles data on its website and in other games."
   path="/policy"
 >
-  <section class="section" data-reveal>
+  <section class="section">
     <div class="container section-heading">
       <p class="eyebrow">Policy</p>
       <h1>Privacy and Data Handling</h1>
-      <p>Last updated: March 5, 2026</p>
+      <p>Updated <time datetime="2026-12-27">27 December 2026</time></p>
     </div>
   </section>
 
-  <section class="section" data-reveal>
+  <!-- Keep the policy visible without JavaScript, including in small in-app browsers. -->
+  <section class="section" aria-label="Privacy policies">
     <div class="container policy-stack">
+      <article id="bin-day" class="panel bin-day" aria-labelledby="bin-day-title">
+        <p class="eyebrow">For families</p>
+        <h2 id="bin-day-title">Bin Day – Garbage Trucks privacy policy</h2>
+        <p>
+          Children can play all of Wattle Bay offline on iPhone, iPad and Android. There are no accounts, ads,
+          purchases or chat. Blindsided Games does not collect, sell or share personal information through gameplay.
+          We do not use advertising identifiers, gameplay telemetry or third-party analytics in Bin Day.
+          The advertising and analytics sections below apply to other services.
+        </p>
+        <h3>What stays on the device</h3>
+        <ul>
+          <li>
+            Your town, progress and settings stay on your device until you clear the game’s data or delete the app and
+            its data. Blindsided Games has no copy of the town to retrieve or delete. Your operating system may back
+            up this data. You can manage those copies in your device’s backup settings.
+          </li>
+          <li>
+            The game uses your device’s language and region to choose the language and driving side. It uses no GPS
+            or location permission. You can change both choices in Parents.
+          </li>
+          <li>
+            To open Parents, a grown-up reads three number words and taps the matching digits. The game generates
+            the code on the device and clears the entry after a check or when the panel closes. It never saves or
+            sends the code. The game does not ask for a name, age or date of birth.
+          </li>
+        </ul>
+        <h3>Choices for grown-ups</h3>
+        <p>
+          Parents locks when you close it, leave the game or let the panel time out. Its privacy link opens this
+          website in your device’s browser. Our website receives the web request separately from the game.
+          The <a href="#studio">studio policy below</a> covers the website. Apple, Google and your device provider
+          manage their own store and backup services.
+        </p>
+        <h3>Support and privacy requests</h3>
+        <p>
+          Grown-ups can email <a href="mailto:support@blindsidedgames.com">support@blindsidedgames.com</a>
+          for help or to request access, correction or deletion of support information. Please leave children’s
+          personal details out of messages and screenshots.
+        </p>
+        <p>
+          We use your email address and message to help you. We limit access to people who handle support and keep
+          correspondence only as long as needed to resolve your request or meet legal obligations.
+        </p>
+      </article>
+      <h2 id="studio">Blindsided Games studio policy</h2>
       <article class="panel">
         <h2>1. Scope</h2>
         <p>
           This policy applies to blindsidedgames.com, official Blindsided Games communications, and game services
-          published under Blindsided Games branding unless a platform-specific policy states otherwise.
+          published under Blindsided Games branding unless a game-specific or platform-specific policy states otherwise.
+          For Bin Day, see the <a href="#bin-day">Bin Day privacy policy</a> above.
         </p>
       </article>
 
@@ -82,3 +129,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .bin-day { min-width: 0; overflow-wrap: anywhere; }
+  .bin-day h3 { margin: 1.25rem 0 0.5rem; }
+  .bin-day li + li { margin-top: 0.6rem; }
+  .bin-day a, a[href="#bin-day"] { text-decoration: underline; text-underline-offset: 0.15em; }
+  #studio { margin-top: 1.5rem; }
+  #bin-day, #studio { scroll-margin-top: 1rem; }
+</style>
