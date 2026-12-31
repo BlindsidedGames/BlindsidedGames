@@ -26,6 +26,10 @@
     {
       "binding": "IDS_ANALYTICS",
       "dataset": "ids_gameplay_events"
+    },
+    {
+      "binding": "ECHOES_ANALYTICS",
+      "dataset": "echoes_gameplay_events"
     }
   ],
   "vars": {
